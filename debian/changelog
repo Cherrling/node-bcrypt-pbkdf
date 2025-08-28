@@ -1,3 +1,15 @@
+node-bcrypt-pbkdf (1.0.2-3) unstable; urgency=medium
+
+  [ Debian Janitor ]
+  * Remove constraints unnecessary since buster:
+    + Build-Depends: Drop versioned constraint on node-tweetnacl.
+    + node-bcrypt-pbkdf: Drop versioned constraint on node-tweetnacl in Depends.
+  * Bump debhelper from old 12 to 13.
+  * Update standards version to 4.5.1, no changes needed.
+  * Apply multi-arch hints. + node-bcrypt-pbkdf: Add :any qualifier for nodejs dependency.
+
+ -- Jelmer Vernooĳ <jelmer@debian.org>  Tue, 22 Nov 2022 15:28:00 +0000
+
 node-bcrypt-pbkdf (1.0.2-2) unstable; urgency=medium
 
   * Use secure copyright file specification URI.
